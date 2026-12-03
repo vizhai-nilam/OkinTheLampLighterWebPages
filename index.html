@@ -6,36 +6,42 @@
 <title>Okin the Lamplighter — a pixel-art mountain adventure</title>
 <meta name="description" content="Okin the Lamplighter is a pixel-art platformer for Android. Relight the lamps of a lost mountain city across ten long levels. No adverts, no accounts, fully offline.">
 <meta name="theme-color" content="#120e22">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Okin the Lamplighter">
+<meta property="og:description" content="A pixel-art platformer. Relight the lamps of a lost mountain city across ten long levels.">
+<meta property="og:image" content="images/feature.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="images/icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#story">Skip to the story</a>
 
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="#top"><img src="images/icon.png" alt="" width="34" height="34"> Okin the Lamplighter</a>
     <nav class="menu">
-      <a href="#story">Story</a><a href="#video">Video</a><a href="#levels">Levels</a><a href="#features">Features</a><a href="#get">Get it</a><a href="privacy.html">Privacy</a>
+      <a href="#story">Story</a><a href="#cast">Cast</a><a href="#video">Video</a><a href="#levels">Levels</a><a href="#art">Pixel art</a><a href="#get">Get it</a><a href="privacy.html">Privacy</a>
     </nav>
   </div>
 </header>
 
-<main id="top">
+<main id="top" tabindex="-1">
   <div class="hero">
     <div class="wrap">
       <div>
-        <h1><small>A mountain adventure</small>Okin the Lamplighter</h1>
-        <p class="lead">The lamps of the Hold went dark long ago. Take the Delver's Blade, run, jump and fight your way down ten long levels, and light them again, one lantern at a time.</p>
+        <h1><small>An underworld adventure</small>Okin the Lamplighter</h1>
+        <p class="lead">You are Okin, the youngest miner in the mountain. The lamps of the Hold went dark long ago, and you are the one who can light them again. Run, jump, fight, and bring the light back, one lantern at a time.</p>
         <div class="cta">
           <a class="btn gold" href="#video">Watch the game</a>
           <a class="btn" href="#story">Read the story</a>
         </div>
         <div class="facts">
-          <span class="fact">10 levels</span><span class="fact">31 villains</span><span class="fact">No adverts</span><span class="fact">Works offline</span>
+          <span class="fact">10 levels</span><span class="fact">31 villains</span><span class="fact">Works offline</span>
         </div>
       </div>
       <div class="frame">
-        <video controls muted loop playsinline preload="metadata" poster="media/duel.jpg">
+        <video controls muted loop playsinline autoplay preload="metadata" poster="media/duel.jpg" aria-label="Okin fights the Goblin Captain">
           <source src="media/duel.mp4" type="video/mp4">
         </video>
       </div>
@@ -44,20 +50,44 @@
 
   <section id="story">
     <div class="wrap">
-      <h2>The story</h2>
-      <p class="sub">A city under the mountain, and one small light.</p>
       <div class="story">
         <div>
+          <h2>The story</h2>
+          <p class="sub">A city under the mountain, and one small light.</p>
           <p>Deep under the mountain lies the Hold, a city the miners lost long ago. Its streets are still there. Its towers still stand. But every lamp has gone out, and the dark has filled with goblins, bats, cave beasts and worse.</p>
           <p>Okin is the youngest of the miners. When the old stories turn out to be true, Okin takes up the Delver's Blade and goes down alone, with a headlamp, a good sword and a stubborn heart.</p>
           <p>Each level hides a lamp that must be reached and lit. Each one has its own trouble: broken bridges, runaway carts, rising lava, ice and wind, and at the end of every road a villain who does not want the light back.</p>
+        </div>
+        <figure class="hero-card">
+          <div class="frame"><img class="pix" src="images/cast/okin.png" alt="Okin, the young miner, in a silver helmet with a glowing lamp" width="240" height="240"></div>
+          <figcaption>Okin, the Lamplighter</figcaption>
           <div class="quote">"I've had worse mornings."</div>
-        </div>
-        <div class="cast">
-          <div class="panel"><h3>Okin</h3><p>The youngest miner. Small, brave and quick with a joke, even in the dark.</p></div>
-          <div class="panel"><h3>Old Bram</h3><p>The old lamplighter. He teaches Okin how the lamps work and why they matter.</p></div>
-          <div class="panel"><h3>Tilly</h3><p>A friend Okin meets in the Hold, and a welcome face in the dark.</p></div>
-        </div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="cast">
+    <div class="wrap">
+      <h2>Meet the cast</h2>
+      <p class="sub">Friends at your back, and a long line of trouble in front of you.</p>
+      <div class="friends">
+        <div class="panel who"><img class="pix" src="images/cast/okin.png" alt="" width="120" height="120" loading="lazy"><div><h3>Okin</h3><p>That is you. The youngest of the miners, small and stubborn, with a good sword, a headlamp and a joke ready even in the dark.</p></div></div>
+        <div class="panel who"><img class="pix" src="images/cast/bram.png" alt="" width="120" height="120" loading="lazy"><div><h3>Old Bram</h3><p>The old lamplighter. He talks you through every level, keeps notes on each creature you meet, and hasn't seen the lamps this bright in fifty years.</p></div></div>
+        <div class="panel who"><img class="pix tilly" src="images/cast/tilly.png" alt="" width="100" height="112" loading="lazy"><div><h3>Tilly</h3><p>She waits at home with the stew. In the dark she hides under her blanket. Light the lamps and she cheers.</p></div></div>
+      </div>
+      <h3 class="subhead">31 villains. Here are some you will meet.</h3>
+      <p class="sub">Each one has a pattern. Learn it, find the opening, then strike.</p>
+      <div class="villains">
+        <div class="panel vil"><img class="pix" src="images/cast/captain.png" alt="" loading="lazy"><h3>Goblin Captain</h3><p>Jump the charge.</p></div>
+        <div class="panel vil"><img class="pix" src="images/cast/bat.png" alt="" loading="lazy"><h3>Giant Bat</h3><p>Aim upward while it flies.</p></div>
+        <div class="panel vil"><img class="pix" src="images/cast/brute.png" alt="" loading="lazy"><h3>Forge Brute</h3><p>Jump the shockwaves.</p></div>
+        <div class="panel vil"><img class="pix" src="images/cast/warden.png" alt="" loading="lazy"><h3>Stone Warden</h3><p>Its heart opens after a slam.</p></div>
+        <div class="panel vil"><img class="pix" src="images/cast/serpent.png" alt="" loading="lazy"><h3>Tide Serpent</h3><p>Hit it when its head rests on the floor.</p></div>
+        <div class="panel vil"><img class="pix" src="images/cast/tyrant.png" alt="" loading="lazy"><h3>Gear Tyrant</h3><p>Jump low saws, stay down for high ones.</p></div>
+        <div class="panel vil"><img class="pix" src="images/cast/queen.png" alt="" loading="lazy"><h3>Rime Queen</h3><p>Mind your footing. Strike while she kneels.</p></div>
+        <div class="panel vil"><img class="pix" src="images/cast/eater.png" alt="" loading="lazy"><h3>The Lamp Eater</h3><p>Walk against its pull.</p></div>
+        <div class="panel vil"><img class="pix" src="images/cast/mason.png" alt="" loading="lazy"><h3>The Night Mason</h3><p>Watch both walls. Strike while it rebuilds.</p></div>
       </div>
     </div>
   </section>
@@ -92,27 +122,39 @@
         <div class="panel level"><span class="num">LEVEL 10</span><h3>The Door Halls</h3><p>The last doors, the last lamp, and the Night Mason.</p></div>
       </div>
       <div class="shots">
-        <div class="frame"><img src="images/1_mine_gate.jpg" alt="Okin at the Mine Gate" loading="lazy"></div>
-        <div class="frame"><img src="images/2_cart_tunnels.jpg" alt="A cart tunnel" loading="lazy"></div>
-        <div class="frame"><img src="images/3_frost_vaults.jpg" alt="The Frost Vaults" loading="lazy"></div>
-        <div class="frame"><img src="images/4_starwell.jpg" alt="The Starwell" loading="lazy"></div>
-        <div class="frame"><img src="images/5_door_halls.jpg" alt="The Door Halls" loading="lazy"></div>
-        <div class="frame"><img src="images/6_night_mason.jpg" alt="The Night Mason" loading="lazy"></div>
+        <figure class="shot"><div class="frame"><img src="images/1_mine_gate.jpg" alt="Okin at the Mine Gate" loading="lazy"></div><figcaption>The Mine Gate</figcaption></figure>
+        <figure class="shot"><div class="frame"><img src="images/2_cart_tunnels.jpg" alt="A cart tunnel" loading="lazy"></div><figcaption>Cart Tunnels</figcaption></figure>
+        <figure class="shot"><div class="frame"><img src="images/3_frost_vaults.jpg" alt="The Frost Vaults" loading="lazy"></div><figcaption>The Frost Vaults</figcaption></figure>
+        <figure class="shot"><div class="frame"><img src="images/4_starwell.jpg" alt="The Starwell" loading="lazy"></div><figcaption>The Starwell</figcaption></figure>
+        <figure class="shot"><div class="frame"><img src="images/5_door_halls.jpg" alt="The Door Halls" loading="lazy"></div><figcaption>The Door Halls</figcaption></figure>
+        <figure class="shot"><div class="frame"><img src="images/6_night_mason.jpg" alt="The Night Mason" loading="lazy"></div><figcaption>The Night Mason</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="art">
+    <div class="wrap">
+      <h2>Pixel art</h2>
+      <p class="sub">Every hero, villain, brick and lamp was drawn for this game, one small square at a time. Nothing is borrowed. Even the sounds and the tunes were made for it.</p>
+      <div class="artrow">
+        <div class="panel zoom"><img class="pix" src="images/cast/queen.png" alt="" loading="lazy"><p>Each villain is a tiny picture, enlarged without blur so every square stays sharp.</p></div>
+        <div class="panel zoom"><img class="pix" src="images/cast/bram.png" alt="" loading="lazy"><p>Faces get their own bigger portraits, so you can see who is talking.</p></div>
+        <div class="panel zoom"><img class="pix" src="images/cast/tilly.png" alt="" loading="lazy" style="height:150px;width:auto"><p>Even the small folk at home are made square by square, and they have moods.</p></div>
       </div>
     </div>
   </section>
 
   <section id="features">
     <div class="wrap">
-      <h2>What is inside</h2>
-      <p class="sub">A small game made with care, and no tricks.</p>
+      <h2>Is this your kind of game?</h2>
+      <p class="sub">If you nodded at any of these, come on down.</p>
       <div class="feats">
-        <div class="panel"><h3>Hand-made pixel art</h3><p>Every picture, sound and tune is made for this game.</p></div>
-        <div class="panel"><h3>A sword that never runs out</h3><p>Plus eight more weapons that arrive as you go deeper.</p></div>
-        <div class="panel"><h3>Aim your way</h3><p>Touch to aim, or use the fire button. Play the way that feels right.</p></div>
-        <div class="panel"><h3>31 villains</h3><p>Half-way guardians and final bosses, each with a pattern to learn.</p></div>
-        <div class="panel"><h3>Secret caverns</h3><p>Every level hides a secret cavern for the curious.</p></div>
-        <div class="panel"><h3>No adverts, no accounts</h3><p>It works offline and asks for nothing but vibration.</p></div>
+        <div class="panel"><h3>You like a fair fight</h3><p>Every villain has a pattern you can read. Lose, learn, win. No luck, no tricks.</p></div>
+        <div class="panel"><h3>You play in short bursts</h3><p>Play a level on the bus or an evening. Your place is saved, and it works offline.</p></div>
+        <div class="panel"><h3>You love secrets</h3><p>Every level hides a secret cavern for the curious.</p></div>
+        <div class="panel"><h3>You want it your way</h3><p>A sword that never runs out, plus eight more weapons as you go deeper. Touch to aim, or use the fire button.</p></div>
+        <div class="panel"><h3>You hate being pestered</h3><p>No adverts. No accounts. It asks for nothing but vibration.</p></div>
+        <div class="panel"><h3>You like a little warmth</h3><p>A small story about a city, a lamp, and the people waiting for the light.</p></div>
       </div>
     </div>
   </section>
@@ -120,8 +162,8 @@
   <section id="get" class="get">
     <div class="wrap">
       <div class="panel">
-        <h2>Get the game</h2>
-        <p>Okin the Lamplighter is coming to Android on Google Play. It is in closed testing now.</p>
+        <h2>Light the first lamp</h2>
+        <p>The Hold is waiting in the dark. Okin the Lamplighter is coming to Android on Google Play, and it is in closed testing now.</p>
         <p><span class="btn off">Coming soon</span></p>
         <p style="color:var(--muted);font-size:.9rem">Read the <a href="privacy.html">privacy policy</a>. Made by <a href="https://vizhai-nilam.co.in/">Vizhai Nilam</a>.</p>
       </div>
@@ -137,5 +179,25 @@
   </div>
 </footer>
 
+<div class="lightbox" id="lb" role="dialog" aria-label="Picture"><button class="btn" type="button">Close</button><button class="btn nav prev" type="button" data-nav="-1" aria-label="Previous picture">&lsaquo;</button><button class="btn nav next" type="button" data-nav="1" aria-label="Next picture">&rsaquo;</button><img alt=""></div>
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  var lb=document.getElementById('lb'), big=lb.querySelector('img');
+  var imgs=[].slice.call(document.querySelectorAll('.shot img')), cur=0;
+  function show(i){ cur=(i+imgs.length)%imgs.length; big.src=imgs[cur].src; big.alt=imgs[cur].alt; lb.classList.add('on'); }
+  function close(){ lb.classList.remove('on'); }
+  imgs.forEach(function(im,i){ im.tabIndex=0; im.addEventListener('click',function(){show(i);}); im.addEventListener('keydown',function(e){ if(e.key==='Enter') show(i); }); });
+  lb.addEventListener('click',function(e){ if(e.target.dataset.nav){ show(cur+(+e.target.dataset.nav)); e.stopPropagation(); } else close(); });
+  document.addEventListener('keydown',function(e){
+    if(!lb.classList.contains('on')) return;
+    if(e.key==='Escape') close(); if(e.key==='ArrowRight') show(cur+1); if(e.key==='ArrowLeft') show(cur-1);
+  });
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } }); },{threshold:.05,rootMargin:'0px 0px -4% 0px'});
+    document.querySelectorAll('.panel,.clip,.shot').forEach(function(el){ el.classList.add('rv'); io.observe(el); });
+  }
+})();
+</script>
 </body>
 </html>
