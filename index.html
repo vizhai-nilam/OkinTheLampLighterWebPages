@@ -185,8 +185,8 @@
   document.documentElement.classList.add('js');
   var lb=document.getElementById('lb'), big=lb.querySelector('img');
   var imgs=[].slice.call(document.querySelectorAll('.shot img')), cur=0;
-  function show(i){ cur=(i+imgs.length)%imgs.length; big.src=imgs[cur].src; big.alt=imgs[cur].alt; lb.classList.add('on'); }
-  function close(){ lb.classList.remove('on'); }
+  function show(i){ cur=(i+imgs.length)%imgs.length; big.src=imgs[cur].src; big.alt=imgs[cur].alt; lb.classList.add('on'); document.body.classList.add('lb-open'); }
+  function close(){ lb.classList.remove('on'); document.body.classList.remove('lb-open'); }
   imgs.forEach(function(im,i){ im.tabIndex=0; im.addEventListener('click',function(){show(i);}); im.addEventListener('keydown',function(e){ if(e.key==='Enter') show(i); }); });
   lb.addEventListener('click',function(e){ if(e.target.dataset.nav){ show(cur+(+e.target.dataset.nav)); e.stopPropagation(); } else close(); });
   document.addEventListener('keydown',function(e){
