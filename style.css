@@ -1,0 +1,101 @@
+/* Okin the Lamplighter: site theme taken from the game's own screens.
+   Dark navy and purple panels, bronze frames, gold lettering, teal runes, orange lamp-glow. */
+:root {
+  --night:#120e22; --night2:#1b1531; --panel:#241b3f; --panel2:#2e2350;
+  --bronze:#a06a3a; --bronze-hi:#d79a5a; --bronze-lo:#5a371c;
+  --gold:#ffd34d; --teal:#7ef4e6; --lamp:#ffb04a; --text:#e9e2f7; --muted:#a99fc7;
+  --pixel:"Courier New",Consolas,"Lucida Console",monospace;
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; color:var(--text); background:var(--night); font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.65; -webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(circle at 50% -10%,rgba(255,176,74,.14),transparent 55%),
+    radial-gradient(circle,rgba(126,244,230,.10) 1px,transparent 1.5px);
+  background-size:auto,34px 34px; }
+a { color:var(--teal); }
+.wrap { max-width:1040px; margin:0 auto; padding:0 20px; }
+h1,h2,h3,.pix { font-family:var(--pixel); font-weight:700; text-transform:uppercase; letter-spacing:1px; }
+h2 { color:var(--gold); font-size:clamp(1.4rem,4vw,2rem); margin:0 0 6px; text-shadow:3px 3px 0 #000; }
+h3 { color:var(--gold); margin:0 0 4px; font-size:1.05rem; }
+.sub { color:var(--muted); margin:0 0 28px; max-width:62ch; }
+section { padding:56px 0; }
+section + section { border-top:4px solid var(--bronze-lo); }
+
+/* the game's buttons: chunky bronze-framed blocks with a hard shadow */
+.btn { display:inline-block; font-family:var(--pixel); font-weight:700; text-transform:uppercase; letter-spacing:1px; text-decoration:none; color:var(--gold);
+  background:var(--panel2); padding:12px 22px; border:3px solid var(--bronze); border-radius:4px; cursor:pointer;
+  box-shadow:inset 0 0 0 2px var(--bronze-lo), inset 0 -5px 0 rgba(0,0,0,.35), 4px 4px 0 #000; transition:transform .08s, box-shadow .08s; }
+.btn:hover { background:#3a2c63; border-color:var(--bronze-hi); }
+.btn:active { transform:translate(3px,3px); box-shadow:inset 0 0 0 2px var(--bronze-lo), 1px 1px 0 #000; }
+.btn.gold { color:#2a1600; background:linear-gradient(#ffe27a,#ffb83a); border-color:#fff1b0; box-shadow:inset 0 -5px 0 rgba(150,80,0,.45), 4px 4px 0 #000; }
+.btn.gold:hover { background:linear-gradient(#fff0a0,#ffc84f); }
+.btn.off { opacity:.6; cursor:default; }
+
+/* panels: the game's framed boxes */
+.panel { background:linear-gradient(var(--panel),var(--night2)); border:3px solid var(--bronze); border-radius:4px; padding:20px;
+  box-shadow:inset 0 0 0 2px var(--bronze-lo), 6px 6px 0 #000; }
+
+/* top menu */
+header.nav { position:sticky; top:0; z-index:10; background:rgba(18,14,34,.94); border-bottom:4px solid var(--bronze-lo); }
+.nav .wrap { display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:62px; flex-wrap:wrap; padding-top:8px; padding-bottom:8px; }
+.brand { display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--gold); font-family:var(--pixel); font-weight:700; text-transform:uppercase; letter-spacing:1px; }
+.brand img { width:34px; height:34px; image-rendering:pixelated; border:2px solid var(--bronze); display:block; }
+.menu { display:flex; flex-wrap:wrap; gap:8px; }
+.menu a { font-family:var(--pixel); font-weight:700; text-transform:uppercase; letter-spacing:1px; font-size:.82rem; text-decoration:none; color:var(--text);
+  background:var(--panel); border:2px solid var(--bronze-lo); border-radius:3px; padding:7px 12px; box-shadow:3px 3px 0 #000; }
+.menu a:hover, .menu a.here { color:var(--gold); border-color:var(--bronze-hi); background:var(--panel2); }
+
+/* hero */
+.hero { padding:44px 0 56px; }
+.hero .wrap { display:grid; grid-template-columns:1.05fr 1fr; gap:34px; align-items:center; }
+.hero h1 { font-size:clamp(2rem,6vw,3.4rem); line-height:1.08; margin:0 0 14px; color:var(--gold); text-shadow:4px 4px 0 #000, 0 0 28px rgba(255,176,74,.45); }
+.hero h1 small { display:block; color:var(--teal); font-size:.42em; letter-spacing:3px; margin-bottom:8px; text-shadow:2px 2px 0 #000; }
+.hero p.lead { font-size:1.1rem; color:var(--text); max-width:46ch; margin:0 0 24px; }
+.cta { display:flex; flex-wrap:wrap; gap:14px; }
+.frame { border:4px solid var(--bronze); border-radius:4px; box-shadow:inset 0 0 0 2px var(--bronze-lo), 8px 8px 0 #000; background:#000; overflow:hidden; }
+.frame video, .frame img { display:block; width:100%; height:auto; }
+.facts { display:flex; flex-wrap:wrap; gap:10px; margin-top:26px; }
+.fact { font-family:var(--pixel); font-weight:700; text-transform:uppercase; font-size:.78rem; letter-spacing:1px; color:var(--teal); background:var(--panel); border:2px solid var(--bronze-lo); padding:5px 10px; border-radius:3px; }
+
+/* story */
+.story { display:grid; grid-template-columns:1.2fr 1fr; gap:26px; align-items:start; }
+.story p { margin:0 0 14px; }
+.quote { font-family:var(--pixel); background:#f6efd9; color:#2b2112; padding:10px 14px; border:3px solid #2b2112; border-radius:3px; box-shadow:4px 4px 0 #000; display:inline-block; position:relative; margin:6px 0 4px; }
+.cast { display:grid; gap:12px; }
+.cast .panel { padding:14px 16px; }
+.cast p { margin:0; color:var(--muted); font-size:.95rem; }
+
+/* videos */
+.clips { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:26px; }
+.clip p { margin:10px 2px 0; color:var(--muted); font-size:.95rem; }
+.clip h3 { margin-top:12px; }
+
+/* levels */
+.levels { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:16px; counter-reset:lvl; }
+.level { position:relative; padding:16px 16px 16px 16px; }
+.level .num { font-family:var(--pixel); font-weight:700; color:var(--teal); font-size:.8rem; letter-spacing:2px; }
+.level p { margin:4px 0 0; color:var(--muted); font-size:.92rem; }
+.shots { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:22px; margin-top:34px; }
+
+/* features */
+.feats { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+.feats .panel p { margin:0; color:var(--muted); font-size:.95rem; }
+
+/* get the game */
+.get { text-align:center; }
+.get .panel { max-width:640px; margin:0 auto; }
+
+footer { border-top:4px solid var(--bronze-lo); padding:26px 0 40px; color:var(--muted); font-size:.9rem; background:#0d0a1a; }
+footer .wrap { display:flex; flex-wrap:wrap; gap:10px 24px; justify-content:space-between; }
+footer a { color:var(--teal); }
+
+/* privacy page */
+.doc { max-width:760px; margin:40px auto 60px; }
+.doc h2 { margin-top:30px; font-size:1.2rem; }
+.doc h1 { color:var(--gold); font-size:clamp(1.6rem,5vw,2.4rem); text-shadow:3px 3px 0 #000; margin:0 0 6px; }
+.doc p, .doc li { color:var(--text); }
+
+@media (max-width:820px) {
+  .hero .wrap, .story { grid-template-columns:1fr; }
+  .nav .wrap { justify-content:center; }
+}
